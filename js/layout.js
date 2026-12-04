@@ -37,6 +37,8 @@
       if (Object.keys(arcs).length > 24) arcs = {};
       arcs[key] = table;
     }
+    // A screen with no size yet has no edge to travel along (and 0 / 0 is not a number).
+    if (!table[STEPS]) return parameter;
     var turns = parameter / (Math.PI * 2);
     var wanted = (turns - Math.floor(turns)) * table[STEPS];
     var low = 0;
