@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noppakun Khunrach: Character Designer Portfolio</title>
+  <meta name="description" content="Characters, key visuals, social media work, illustrations and storyboards by Noppakun Khunrach, a character designer in Bangkok.">
+  <meta property="og:title" content="Noppakun Khunrach: Character Designer Portfolio">
+  <meta property="og:description" content="Open 12 books of characters, key visuals, illustrations and storyboards.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://kakseed4th-tech.github.io/assets/share.jpg">
+  <meta property="og:url" content="https://kakseed4th-tech.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f1eee8">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700;800;900&family=Noto+Sans+Thai:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/books.css">
+  <link rel="stylesheet" href="css/reader.css">
+</head>
+<body class="mode-orbit">
+  <a class="skip" href="#shelf">Skip to the books</a>
+
+  <header class="top">
+    <p class="top__stats"><b>12</b> books · <b>3</b> awards<br>Character design from Bangkok</p>
+    <a class="brand" href="#" aria-label="Noppakun Khunrach, back to the start"><span>Noppakun</span><span>Khunrach</span></a>
+    <nav class="top__actions" aria-label="Contact">
+      <a class="pill pill--email" id="email-link" href="mailto:noppakun.gem@gmail.com">Email me</a>
+      <button class="pill" type="button" id="about-button">About <span class="pill__face"><img src="assets/art/chick-cutout.webp" alt=""></span></button>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero" aria-labelledby="headline">
+    <p class="hero__hand">Character Designer · 2026</p>
+    <h1 class="hero__title" id="headline">Hello,<br>I'm <button class="mini" type="button" id="mini" aria-label="Open the highlighted book"></button> Noppakun.</h1>
+    <p class="hero__sub">I am a character designer in Bangkok. These 12 books hold my characters, key visuals, social media work, illustrations and storyboards.</p>
+    <div class="hero__controls">
+      <button class="cta" type="button" id="view-button"><span id="view-label">View the work</span> <span aria-hidden="true">→</span></button>
+      <div class="chips" id="chips" role="group" aria-label="Show one kind of work"></div>
+    </div>
+  </section>
+
+  <main class="shelf" id="shelf" aria-label="Books" tabindex="-1"></main>
+
+  <p class="hint">
+    <span class="hint__mouse"><span><b>Drag</b> to throw</span><span><b>Scroll</b> to spin</span><span><b>Click</b> to open</span></span>
+    <span class="hint__touch"><span><b>Swipe</b> to spin</span><span><b>Tap</b> to open</span></span>
+  </p>
+
+  <div class="switch" id="switch" role="group" aria-label="Layout">
+    <button type="button" data-view="orbit" aria-pressed="true">Orbit</button>
+    <button type="button" data-view="grid" aria-pressed="false">Grid</button>
+  </div>
+
+  <div class="tooltip" id="tooltip" aria-hidden="true"><b></b><span></span></div>
+
+  <div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden></div>
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Full size artwork" hidden></div>
+  <p class="sr-only" id="status" aria-live="polite"></p>
+
+  <noscript>
+    <p class="noscript">This portfolio needs JavaScript. You can reach Noppakun at <a href="mailto:noppakun.gem@gmail.com">noppakun.gem@gmail.com</a>.</p>
+  </noscript>
+
+  <script src="js/art.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/spring.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/covers.js"></script>
+  <script src="js/shelf.js"></script>
+  <script src="js/reader.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
